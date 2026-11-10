@@ -4,4 +4,5 @@ Install
 Install the files using stow
 
     git submodule update --init
-    stow -t ~ home
+    ./makedirs.sh
+    stow -t ~ home <other> <other>
