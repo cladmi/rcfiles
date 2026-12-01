@@ -1,0 +1,9 @@
+[Security]
+EAP-Method=PEAP
+EAP-Identity=gaetan.harter@enyr.ing
+EAP-PEAP-Phase2-Method=MSCHAPv2
+EAP-PEAP-Phase2-Identity=gaetan.harter@enyr.ing
+EAP-PEAP-Phase2-Password=PASSWORD
+
+[Settings]
+AutoConnect=true
