@@ -1,2 +1,3 @@
 export CO_TESTER_ENYRING_ACCESS=1
 export CO_TESTER_VERBOSE_EXCEPTION=1
+export CO_TESTER_ROOT=${HOME}/work/ws/co-tester/
